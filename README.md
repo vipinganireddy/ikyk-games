@@ -3,8 +3,6 @@
 Fifty browser games in a single HTML file. No build step, no dependencies, no
 network requests. Open the file and play.
 
-**Live:** _[Play it live](https://ikyk-games.vercel.app/)_
-
 ![IKYK Games](og.jpg)
 
 ---
@@ -26,7 +24,8 @@ page makes zero external requests, so it works offline and from a `file://` URL.
 
 ## Running it
 
-Download `index.html` and open it in a browser. That is the whole procedure.
+Clone this repository or download `index.html`, and open it in a browser. That
+is the whole procedure.
 
 ## How it works
 
